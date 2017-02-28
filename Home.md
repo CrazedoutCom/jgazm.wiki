@@ -1,3 +1,4 @@
 Welcome to the jgazm wiki!
 
-asdasdasd
+* [Examples](Examples)
+* [Api documentation](API)
